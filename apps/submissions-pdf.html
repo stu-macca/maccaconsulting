@@ -1,51 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script>
-      (function(w, d, t, u, o) {
-        w[u] = w[u] || [];
-        o.ts = (new Date()).getTime();
-        var n = d.createElement(t);
-        n.src = "https://bat.bing.net/bat.js?ti=343258697";
-        n.async = true;
-        n.onload = n.onreadystatechange = function() {
-          var s = this.readyState;
-          if (!s || s === "loaded" || s === "complete") {
-            o.q = w[u];
-            w[u] = new UET(o);
-            w[u].push("pageLoad");
-            n.onload = n.onreadystatechange = null;
-          }
-        };
-        var i = d.getElementsByTagName(t)[0];
-        i.parentNode.insertBefore(n, i);
-      })(window, document, "script", "uetq", { ti: "343258697", enableAutoSpaTracking: true });
-    </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LCSVXLF1W"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-4LCSVXLF1W');
-      gtag('config', 'AW-18147235295');
-
-      function gtagSendEvent(url) {
-        var callback = function () {
-          if (typeof url === 'string') {
-            window.location = url;
-          }
-        };
-        if (typeof gtag === 'function') {
-          gtag('event', 'manual_event_PURCHASE', {
-            'event_callback': callback,
-            'event_timeout': 2000
-          });
-          return false;
-        }
-        window.location = url;
-        return false;
-      }
-    </script>
+    <script defer src="/assets/analytics.js"></script>
+    <link rel="stylesheet" href="/assets/privacy-controls.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
@@ -115,7 +72,7 @@
             <p>Submission PDF is built for practical submissions work. It supports the final preparation stage of a tender by helping you convert files, package them, and organise them against a numbered Submission Register without overcomplicating the workflow.</p>
             <p>It is especially useful where submissions contain multiple response documents, supporting attachments, reused evidence files, and final naming requirements for upload portals or shared folders.</p>
             <div class="cta-row">
-                <a href="https://apps.microsoft.com/detail/9MX2C6NNVD16?hl=en-au&amp;gl=AU&amp;ocid=pdpshare" role="button" onclick="return gtagSendEvent(this.href);">Get from Microsoft Store</a>
+                <a href="https://apps.microsoft.com/detail/9MX2C6NNVD16?hl=en-au&amp;gl=AU&amp;ocid=pdpshare" role="button">Get from Microsoft Store</a>
             </div>
             <p><small>Viewing on mobile? Submission PDF is a Windows desktop app. Open this page on your Windows PC to install it from Microsoft Store.</small></p>
             <p class="legal-meta"><small>Windows desktop app for PC only. Use of the software is subject to the <a href="/submissions-pdf-terms-licence.html">Submission PDF Terms &amp; Licence</a>.</small></p>
@@ -198,7 +155,7 @@
                     <li>Purchase through Microsoft Store</li>
                 </ul>
                 <div class="cta-row">
-                    <a href="https://apps.microsoft.com/detail/9MX2C6NNVD16?hl=en-au&amp;gl=AU&amp;ocid=pdpshare" role="button" onclick="return gtagSendEvent(this.href);">Get from Microsoft Store</a>
+                    <a href="https://apps.microsoft.com/detail/9MX2C6NNVD16?hl=en-au&amp;gl=AU&amp;ocid=pdpshare" role="button">Get from Microsoft Store</a>
                 </div>
             </div>
         </section>

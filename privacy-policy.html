@@ -1,33 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script>
-      (function(w, d, t, u, o) {
-        w[u] = w[u] || [];
-        o.ts = (new Date()).getTime();
-        var n = d.createElement(t);
-        n.src = "https://bat.bing.net/bat.js?ti=343258697";
-        n.async = true;
-        n.onload = n.onreadystatechange = function() {
-          var s = this.readyState;
-          if (!s || s === "loaded" || s === "complete") {
-            o.q = w[u];
-            w[u] = new UET(o);
-            w[u].push("pageLoad");
-            n.onload = n.onreadystatechange = null;
-          }
-        };
-        var i = d.getElementsByTagName(t)[0];
-        i.parentNode.insertBefore(n, i);
-      })(window, document, "script", "uetq", { ti: "343258697", enableAutoSpaTracking: true });
-    </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LCSVXLF1W"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-4LCSVXLF1W');
-    </script>
+    <script defer src="/assets/analytics.js"></script>
+    <link rel="stylesheet" href="/assets/privacy-controls.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
@@ -117,7 +92,9 @@
 
             <h3>Website Analytics and Advertising</h3>
             <p>We use Google Analytics to understand how visitors use the website and Microsoft Advertising Universal Event Tracking (UET) to measure website activity and advertising performance. These services may use cookies, tracking pixels or similar technologies and may receive information such as your IP address, device and browser details, pages viewed, approximate location and interactions with the website.</p>
-            <p>You can restrict or delete cookies through your browser settings. Blocking some technologies may affect how parts of the website operate. Google and Microsoft handle information under their own privacy policies and provide their own privacy and advertising controls.</p>
+            <p>Optional analytics and advertising measurement are off until you choose to allow them. You can allow analytics alone, allow analytics and advertising measurement, or use essential features only. Use <strong>Privacy preferences</strong> in the footer to change your choice at any time. Your preference is stored in your browser for up to 180 days. Contact enquiries and website access work with optional tracking off. We honour browser Global Privacy Control and Do Not Track signals by keeping optional tracking off.</p>
+            <p>We measure accepted contact-form submissions, email and phone link clicks, views of service sections and software tool pages, and clicks through to Microsoft Store. Where a capability statement is available, we may measure clicks to download it. These analytics events do not include your name, email address, phone number, business details or message. Campaign links use shared activity labels, never individual recipient details. Microsoft Store clicks indicate interest; they do not confirm a purchase, installation or use of a desktop app.</p>
+            <p>Google Analytics receives approved campaign labels and page addresses without other query parameters or fragments. We do not enable Google Signals, user-provided data collection or advertising personalisation in this website implementation. Google and Microsoft handle information under their own privacy policies and provide their own privacy and advertising controls. You can also restrict or delete cookies through your browser settings.</p>
 
             <h3>Disclosure of Your Information</h3>
             <p>We may disclose personal information where reasonably necessary to:</p>
@@ -148,13 +125,13 @@
             <h3>Contact Us</h3>
             <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
             <ul>
-                <li>Email: stu_macca@yahoo.co.uk</li>
-                <li>Phone: +61418961802</li>
+                <li>Email: <a href="mailto:stu_macca@yahoo.co.uk">stu_macca@yahoo.co.uk</a></li>
+                <li>Phone: <a href="tel:+61418961802">+61418961802</a></li>
             </ul>
 
             <h3>Changes to This Privacy Policy</h3>
             <p>We may update this Privacy Policy to reflect changes to our practices, technology providers or legal obligations. The current version will be published on this page with its effective date.</p>
-            <p>Last updated: 15 September 2026</p>
+            <p>Last updated: 5 December 2026</p>
         </section>
     </main>
 

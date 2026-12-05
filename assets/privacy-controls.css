@@ -1,0 +1,22 @@
+/* Consent controls use the site's existing typography and button treatment. */
+.privacy-controls {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 1rem 1rem;
+  max-width: 58rem;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  margin: 0 auto;
+  padding: 1rem;
+  background: #fff;
+  color: #263238;
+  border: 1px solid #607d8b;
+  border-radius: .4rem;
+  box-shadow: 0 .2rem 1rem #0003;
+  font-size: .9rem;
+}
+.privacy-controls[hidden] { display: none; }
+.privacy-controls p { margin: .5rem 0; }
+.privacy-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.privacy-actions button { width: auto; margin: 0; padding: .45rem .7rem; font-size: .85rem; }
+.privacy-settings-link { width: auto; padding: 0; margin: .5rem; border: 0; background: transparent; color: inherit; text-decoration: underline; font-size: inherit; }
