@@ -297,7 +297,7 @@
       }
       if (url.origin !== window.location.origin) return;
       if (TOOLS[url.pathname]) event('select_tool', { tool_name: TOOLS[url.pathname] });
-      // Opt-in hook for a future published capability statement. Never send filenames or link text.
+      // Count marked capability links without sending filenames or link text.
       if (link.hasAttribute('data-capability-statement') && /\.pdf$/i.test(url.pathname)) {
         event('capability_download', { asset_name: 'capability_statement' });
       }
