@@ -391,3 +391,12 @@ test('Google initialization and custom events explicitly suppress user-provided 
   assert.equal(Object.keys(s.configs()[0][2].user_data).length, 0);
   assert.equal(Object.keys(s.events('generate_lead')[0][2].user_data).length, 0);
 });
+
+test('withdrawing advertising alone preserves the permitted analytics session cookies', () => {
+  const s = setup({ saved: choice(true, true) });
+  s.approve('analytics');
+  assert.equal(s.window['ga-disable-' + ga], false);
+  assert.equal(s.reloads(), 1);
+  assert.equal(s.cookies.some(value => value.startsWith('_ga')), false);
+  assert.ok(s.cookies.some(value => value.startsWith('_uetvid=')));
+});

@@ -191,7 +191,8 @@
 
   function clearTrackingCookies() {
     const names = document.cookie.split(';').map(part => part.trim().split('=')[0])
-      .filter(name => /^(_ga(?:_|$)|_gid$|_gat|_gcl_|_uet)/.test(name));
+      .filter(name => !consent.analytics && /^(_ga(?:_|$)|_gid$|_gat)/.test(name) ||
+        !consent.advertising && /^(_gcl_|_uet)/.test(name));
     for (const name of names) {
       for (const domain of ['', '; domain=' + window.location.hostname, '; domain=.mcmillantendering.com.au']) {
         document.cookie = name + '=; Max-Age=0; path=/' + domain + '; SameSite=Lax';
