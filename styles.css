@@ -1022,12 +1022,15 @@ body#index-page .prospect-content > section { margin: 0 0 .8rem; padding: clamp(
 .contact-layout form { margin: 0; }
 .engagement-examples { margin: 1.5rem 0; padding-left: 1rem; border-left: .22rem solid #169bc1; }
 .engagement-examples h2 { margin-top: 1rem; }
-@media (max-width: 767px) {
+@media (max-width: 959px) {
+  .prospect-nav .nav-right { display: none; }
   .prospect-nav .brand-home img { width: 40px; height: 40px; }
   .prospect-nav .compact-menu { display: block; position: relative; margin: 0; padding: 0; border: 0; }
   .compact-menu summary { margin: 0; padding: .7rem .5rem; color: #063655; cursor: pointer; }
   .compact-menu div { position: absolute; top: 100%; right: 0; min-width: 10rem; background: white; box-shadow: 0 3px 8px #0003; }
   .compact-menu a { display: block; padding: .65rem 1rem; }
+}
+@media (max-width: 767px) {
   body#index-page .prospect-content { margin: .5rem auto; padding: .5rem; }
   .intro-portrait { width: 23%; margin: .15rem 0 .5rem .75rem; }
   .intro-card p:first-of-type { clear: both; }
