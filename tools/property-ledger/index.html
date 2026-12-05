@@ -44,31 +44,27 @@
     </script>
 </head>
 <body id="property-ledger-page">
-    <nav class="container-fluid">
-        <ul class="nav-left">
-            <li><img src="/Logo.webp" alt="Stuart McMillan Tendering Win Strategy Expert Logo"><strong>McMillan Tendering</strong></li>
-        </ul>
-        <ul class="nav-right">
-            <li><a href="/index.html#home">Home</a></li>
-            <li><a href="/my-services.html">My Services</a></li>
-            <li><a href="/apps.html" aria-current="page">Tools</a></li>
-            <li><a href="/index.html#about">About Me</a></li>
-            <li><a href="/index.html#contact">Contact Me</a></li>
-            <li><a href="/testimonials.html">Testimonials</a></li>
-            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
-        </ul>
-        <div class="dropdown">
-            <button class="dropbtn">Menu</button>
-            <div class="dropdown-content">
-                <a href="/index.html#home">Home</a>
-                <a href="/my-services.html">My Services</a>
-                <a href="/apps.html" aria-current="page">Tools</a>
-                <a href="/index.html#about">About Me</a>
-                <a href="/index.html#contact">Contact Me</a>
-                <a href="/testimonials.html">Testimonials</a>
-                <a href="/privacy-policy.html">Privacy Policy</a>
-            </div>
+    <nav class="container-fluid prospect-nav" aria-label="Main navigation">
+      <a class="brand-home" href="/index.html#home"><img src="/Logo.webp" width="52" height="52" alt="">McMillan Tendering</a>
+      <ul class="nav-right">
+        <li><a href="/index.html#home">Home</a></li>
+        <li><a href="/my-services.html">Services</a></li>
+        <li><a href="/index.html#about">About Stuart</a></li>
+        <li><a href="/testimonials.html">Testimonials</a></li>
+        <li><a href="/apps.html">Tools</a></li>
+        <li><a href="/index.html#contact">Contact</a></li>
+      </ul>
+      <details class="compact-menu">
+        <summary>Menu</summary>
+        <div>
+          <a href="/index.html#home">Home</a>
+          <a href="/my-services.html">Services</a>
+          <a href="/index.html#about">About Stuart</a>
+          <a href="/testimonials.html">Testimonials</a>
+          <a href="/apps.html">Tools</a>
+          <a href="/index.html#contact">Contact</a>
         </div>
+      </details>
     </nav>
 
     <main class="container">
@@ -226,21 +222,5 @@
         <p>&copy; 2026 Macca Consulting Pty Ltd | ACN: 679 210 309</p>
     </footer>
 
-    <script>
-        function hideDropdown() {
-            const dropdownContent = document.querySelector('.dropdown-content');
-            dropdownContent.style.display = 'none';
-        }
-
-        document.querySelectorAll('.dropdown-content a').forEach(link => {
-            link.addEventListener('click', hideDropdown);
-        });
-
-        document.querySelector('.dropbtn').addEventListener('click', function() {
-            const dropdownContent = document.querySelector('.dropdown-content');
-            dropdownContent.style.display = dropdownContent.style.display === 'block' ? 'none' : 'block';
-        });
-
-    </script>
 </body>
 </html>

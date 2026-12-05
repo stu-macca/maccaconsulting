@@ -16,6 +16,22 @@ const pages = ['index.html', 'my-services.html', 'testimonials.html', 'apps.html
   'apps/pdf-editor.html', 'apps/submissions-pdf.html', 'tools/property-ledger/index.html',
   'privacy-policy.html', 'terms-licence.html', 'submissions-pdf-terms-licence.html', '404.html'];
 
+test('site pages use the homepage navigation labels, order and destinations at both menu sizes', () => {
+  const sectionLinks = (file, selector) => {
+    const { document } = parseHTML(readFileSync(join(root, file), 'utf8'));
+    return [...document.querySelectorAll('nav[aria-label="Main navigation"] ' + selector)]
+      .map(a => [a.textContent.trim(), a.getAttribute('href')]);
+  };
+  const expected = sectionLinks('index.html', '.nav-right a');
+  assert.equal(expected.length, 6);
+  const retired = ['forgot-password', 'reset-password', 'set-password'].map(name => 'auth/' + name + '/index.html');
+  for (const page of [...pages, ...retired]) {
+    for (const menu of ['.nav-right a', '.compact-menu a']) {
+      assert.deepEqual(sectionLinks(page, menu), expected, page + ' ' + menu);
+    }
+  }
+});
+
 function setup(options = {}) {
   const file = options.file || 'index.html';
   const { document, window: dom } = parseHTML(readFileSync(join(root, file), 'utf8'));
