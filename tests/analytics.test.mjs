@@ -32,6 +32,13 @@ test('site pages use the homepage navigation labels, order and destinations at b
   }
 });
 
+test('both capability statement download URLs serve identical PDF bytes', () => {
+  const company = readFileSync(join(root, 'downloads/mcmillan-tendering-capability-statement.pdf'));
+  const legacy = readFileSync(join(root, 'downloads/stuart-mcmillan-capability-statement.pdf'));
+  assert.equal(company.toString('ascii', 0, 5), '%PDF-');
+  assert.deepEqual(legacy, company);
+});
+
 function setup(options = {}) {
   const file = options.file || 'index.html';
   const { document, window: dom } = parseHTML(readFileSync(join(root, file), 'utf8'));
