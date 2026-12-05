@@ -79,52 +79,25 @@
     </script>
 </head>
 <body id="my-services-page">
-    <nav class="container-fluid">
-        <ul class="nav-left">
-            <li><img src="/Logo.webp" alt="Stuart McMillan Tendering Win Strategy Expert Logo"><strong>McMillan Tendering</strong></li>
-        </ul>
-        <ul class="nav-right">
-            <li><a href="/index.html#home">Home</a></li>
-            <li class="services-nav-item">
-                <a href="/my-services.html" aria-haspopup="true">Services <span aria-hidden="true">&#9662;</span></a>
-                <ul class="services-nav-menu" aria-label="Services">
-                    <li><a href="/my-services.html#ai-enabled-tendering">AI-Enabled Tendering</a></li>
-                    <li><a href="/my-services.html#bid-tender-production-services">Bid/Tender Production</a></li>
-                    <li><a href="/my-services.html#tendering-process-improvement">Tendering Process Improvement</a></li>
-                    <li><a href="/my-services.html#win-strategy-formulation">Win Strategy</a></li>
-                </ul>
-            </li>
-            <li><a href="/apps.html">Tools</a></li>
-            <li><a href="/index.html#about">About Me</a></li>
-            <li><a href="/index.html#contact">Contact Me</a></li>
-            <li><a href="/testimonials.html">Testimonials</a></li>
-            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
-        </ul>
-        <div class="dropdown">
-            <button class="dropbtn">Menu</button>
-            <div class="dropdown-content">
-                <a href="/index.html#home">Home</a>
-                <a href="/my-services.html">Services Overview</a>
-                <a href="/my-services.html#ai-enabled-tendering" class="mobile-service-link">AI-Enabled Tendering</a>
-                <a href="/my-services.html#bid-tender-production-services" class="mobile-service-link">Bid/Tender Production</a>
-                <a href="/my-services.html#tendering-process-improvement" class="mobile-service-link">Tendering Process Improvement</a>
-                <a href="/my-services.html#win-strategy-formulation" class="mobile-service-link">Win Strategy</a>
-                <a href="/apps.html">Tools</a>
-                <a href="/index.html#about">About Me</a>
-                <a href="/index.html#contact">Contact Me</a>
-                <a href="/testimonials.html">Testimonials</a>
-                <a href="/privacy-policy.html">Privacy Policy</a>
-            </div>
-        </div>
+    <nav class="container-fluid prospect-nav" aria-label="Main navigation">
+      <a class="brand-home" href="/index.html#home"><img src="/Logo.webp" width="52" height="52" alt="">McMillan Tendering</a>
+      <ul class="nav-right"><li><a href="/my-services.html" aria-current="page">Services</a></li><li><a href="/testimonials.html">Testimonials</a></li><li><a href="/apps.html">Tools</a></li><li><a href="/index.html#contact">Contact</a></li></ul>
+      <details class="compact-menu"><summary>Menu</summary><div><a href="/my-services.html" aria-current="page">Services</a><a href="/testimonials.html">Testimonials</a><a href="/apps.html">Tools</a><a href="/index.html#contact">Contact</a></div></details>
     </nav>
 
     <main class="container">
         <section>
-            <hgroup>
-                <h2>My Services</h2>
-                <h3>Flexible Tender, Capability and AI Support</h3>
-            </hgroup>
-            <p>I provide flexible consulting support across the services outlined below, either individually or in combination. Engagements can range from focused strategic assignments and individual tenders through to longer-term or embedded tender capability.</p>
+            <h1>Tender support for your team</h1>
+            <p>You can bring me in for a single decision, a workshop or the whole submission. Here are three ways we could work together.</p>
+            <div class="engagement-examples">
+              <h2>You have a live tender</h2>
+              <p>I review the requirements with you, help you decide whether to bid and identify the evidence you’ll need. If you go ahead, I can manage preparation through to submission.</p>
+              <h2>You have estimators or a bid team</h2>
+              <p>At the outset, we agree what your submission must demonstrate to win. Before lodgement, I independently review the draft against those objectives and show you where the evidence or the offer needs strengthening.</p>
+              <h2>You’re pursuing work before the tender opens</h2>
+              <p>I can facilitate one workshop to agree a win strategy and actions for your team. On a longer pursuit, we can revisit the strategy as conversations with the customer progress.</p>
+            </div>
+            <a href="/index.html#contact" role="button">Discuss a tender with Stuart</a>
         </section>
     </main>
 
@@ -270,21 +243,5 @@
         <a href="/privacy-policy.html">Privacy Policy</a>
         <p>&copy; 2026 Macca Consulting Pty Ltd | ACN: 679 210 309</p>
     </footer>
-
-    <script>
-        function hideDropdown() {
-            const dropdownContent = document.querySelector('.dropdown-content');
-            dropdownContent.style.display = 'none';
-        }
-
-        document.querySelectorAll('.dropdown-content a').forEach(link => {
-            link.addEventListener('click', hideDropdown);
-        });
-
-        document.querySelector('.dropbtn').addEventListener('click', function() {
-            const dropdownContent = document.querySelector('.dropdown-content');
-            dropdownContent.style.display = dropdownContent.style.display === 'block' ? 'none' : 'block';
-        });
-    </script>
 </body>
 </html>

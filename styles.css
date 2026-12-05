@@ -997,6 +997,45 @@ form select:focus {
 }
 
 /* Hide dropdown on desktop */
+
+/* Prospect-facing pages */
+.prospect-nav .brand-home { display: inline-flex; align-items: center; gap: .5rem; color: #063655; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.prospect-nav .compact-menu { display: none; }
+.prospect-nav .nav-right { gap: .75rem; }
+.prospect-nav .nav-right li { margin: 0; }
+:is(#index-page, #my-services-page) :is(main p, main li, main h1, main h2, main h3) { text-align: left; }
+:is(#index-page, #my-services-page) [id] { scroll-margin-top: 5rem; }
+body#index-page .prospect-content { max-width: 980px; margin: 1.5rem auto; padding: .8rem; }
+body#index-page .prospect-content > section { margin: 0 0 .8rem; padding: clamp(1rem, 3.5vw, 2.3rem); }
+.intro-card { display: flow-root; }
+.intro-portrait { float: right; width: 27%; max-width: 230px; height: auto; margin: .35rem 0 1rem 1.5rem; border-radius: .4rem; }
+.intro-card h1 { font-size: clamp(1.8rem, 3.2vw, 2.2rem); line-height: 1.12; margin: 0 0 .8rem; text-wrap: balance; }
+.intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.25rem; margin-top: 1rem; }
+.client-result { border-left: .3rem solid #169bc1; }
+.client-result img { float: right; width: 22%; height: auto; margin: .3rem 0 .6rem 1.2rem; }
+.client-result h2, .prospect-content h2 { line-height: 1.2; font-size: clamp(1.35rem, 3vw, 1.8rem); }
+.service-options, .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.75rem; margin: 1rem 0; }
+.service-options h3, .engagement-examples h2 { font-size: 1.18rem; line-height: 1.3; }
+.service-options h3 a { color: #063655; }
+.contact-details { min-width: 0; overflow-wrap: anywhere; }
+.contact-details p { margin: 0 0 1.15rem; }
+.contact-layout form { margin: 0; }
+.engagement-examples { margin: 1.5rem 0; padding-left: 1rem; border-left: .22rem solid #169bc1; }
+.engagement-examples h2 { margin-top: 1rem; }
+@media (max-width: 767px) {
+  .prospect-nav .brand-home img { width: 40px; height: 40px; }
+  .prospect-nav .compact-menu { display: block; position: relative; margin: 0; padding: 0; border: 0; }
+  .compact-menu summary { margin: 0; padding: .7rem .5rem; color: #063655; cursor: pointer; }
+  .compact-menu div { position: absolute; top: 100%; right: 0; min-width: 10rem; background: white; box-shadow: 0 3px 8px #0003; }
+  .compact-menu a { display: block; padding: .65rem 1rem; }
+  body#index-page .prospect-content { margin: .5rem auto; padding: .5rem; }
+  .intro-portrait { width: 23%; margin: .15rem 0 .5rem .75rem; }
+  .intro-card p:first-of-type { clear: both; }
+  .intro-actions { align-items: flex-start; flex-direction: column; }
+  .service-options, .contact-layout { grid-template-columns: minmax(0,1fr); }
+  .client-result img { float: none; width: 8rem; margin: 0 0 .4rem; }
+}
+
 @media (min-width: 768px) {
     .dropdown {
         display: none;
