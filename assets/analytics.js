@@ -93,6 +93,10 @@
     ad_user_data: 'denied', ad_personalization: 'denied'
   });
   window.gtag('set', 'ads_data_redaction', true);
+  // Explicit empty user_data overrides automatic customer-data enrichment.
+  window.gtag('set', 'user_data', {});
+  window.gtag('set', 'allow_google_signals', false);
+  window.gtag('set', 'allow_ad_personalization_signals', false);
   window['ga-disable-' + GA_ID] = !consent.analytics;
 
   function loadScript(id, src) {
@@ -115,7 +119,7 @@
     if (!measurable || !consent.analytics || !analyticsStarted) return;
     window.gtag('event', name, Object.assign({
       send_to: GA_ID, page_location: safeLocation(), page_referrer: safeReferrer(),
-      page_path: pagePath, transport_type: 'beacon'
+      page_path: pagePath, transport_type: 'beacon', user_data: {}
     }, params, localDebug ? { debug_mode: true } : {}));
   }
 
@@ -151,6 +155,7 @@
       window.gtag('config', GA_ID, {
         page_location: safeLocation(), page_referrer: safeReferrer(),
         page_title: pagePath === '/404.html' ? 'Page Not Found | McMillan Tendering' : document.title,
+        user_data: {},
         allow_google_signals: false, allow_ad_personalization_signals: false,
         ...(localDebug ? { debug_mode: true } : {})
       });
@@ -162,6 +167,7 @@
         adsStarted = true;
         loadGoogle();
         window.gtag('config', ADS_ID, { send_page_view: false,
+          user_data: {},
           page_location: safeLocation(), page_referrer: safeReferrer(),
           allow_ad_personalization_signals: false });
       }

@@ -381,3 +381,13 @@ test('published contact links use the verified existing email and phone', () => 
   assert.equal(s.events('email_click')[0][2].contact_context, 'consulting');
   assert.equal(s.events('phone_click')[0][2].contact_context, 'consulting');
 });
+
+test('Google initialization and custom events explicitly suppress user-provided data enrichment', async () => {
+  const s = setup({ saved: choice() });
+  await s.submit();
+  const globalSetting = s.window.dataLayer.find(args => args[0] === 'set' && args[1] === 'user_data');
+  assert.ok(globalSetting);
+  assert.equal(Object.keys(globalSetting[2]).length, 0);
+  assert.equal(Object.keys(s.configs()[0][2].user_data).length, 0);
+  assert.equal(Object.keys(s.events('generate_lead')[0][2].user_data).length, 0);
+});
